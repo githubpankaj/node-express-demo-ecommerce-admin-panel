@@ -12,3 +12,5 @@ mongoConnect
 .catch(function(error){
   console.log('[!!!] Unable to connect with MongoDB!')
 })
+
+// Welcome to GIT
