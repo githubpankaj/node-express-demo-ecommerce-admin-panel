@@ -12,10 +12,3 @@ mongoConnect
 .catch(function(error){
   console.log('[!!!] Unable to connect with MongoDB!')
 })
-
-// Welcome to GIT
-// Hello world!
-// Change by developer B
-// Welcome to PVPIT
-
-// Welcome to GIT Session
